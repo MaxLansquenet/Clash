@@ -5,21 +5,13 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: "🇹🇼 🇨🇳 台湾 | TWN 3"
+  - name: "🇭🇰 香港3|@ripaojiedian"
     type: anytls
-    server: er8u54dh.df6h451rh.xin
+    server: 5641sdds.df6h451rh.xin
     port: 443
     password: "0324fbc29561"
-    sni: px.ads.linkedin.com
+    sni: images.ctfassets.net
     skip-cert-verify: true
-    udp: true
-  - name: "TW - zhuhai.uk"
-    type: anytls
-    server: theme.lovehk.xyz
-    port: 443
-    password: "87f368b4-2025-46f0-8492-8f749bb97a8b"
-    sni: theme.lovehk.xyz
-    skip-cert-verify: false
     udp: true
   - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
@@ -29,12 +21,12 @@ proxies:
     sni: px.ads.linkedin.com
     skip-cert-verify: true
     udp: true
-  - name: "🇭🇰 香港3|@ripaojiedian"
+  - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
-    server: 5641sdds.df6h451rh.xin
+    server: a54ge.df6h451rh.xin
     port: 443
     password: "0324fbc29561"
-    sni: images.ctfassets.net
+    sni: docs.microsoft.com
     skip-cert-verify: true
     udp: true
   - name: "🇹🇼_TW_台湾_IPV4"
@@ -53,14 +45,37 @@ proxies:
     sni: docs.microsoft.com
     skip-cert-verify: true
     udp: true
-  - name: "🇹🇼 台湾2|@ripaojiedian"
+  - name: "TW - zhuhai.uk"
     type: anytls
-    server: a54ge.df6h451rh.xin
+    server: theme.lovehk.xyz
+    port: 443
+    password: "87f368b4-2025-46f0-8492-8f749bb97a8b"
+    sni: theme.lovehk.xyz
+    skip-cert-verify: false
+    udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 3"
+    type: anytls
+    server: er8u54dh.df6h451rh.xin
     port: 443
     password: "0324fbc29561"
-    sni: docs.microsoft.com
+    sni: px.ads.linkedin.com
     skip-cert-verify: true
     udp: true
+  - name: "TW台湾(mibei77.com 米贝节点分享) (5)"
+    type: vless
+    server: free.fugui.lol
+    port: 19482
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    client-fingerprint: ios
+    servername: swdist.apple.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
   - name: "TW台湾(mibei77.com 米贝节点分享) (2)"
     type: vless
     server: free.fugui.lol
@@ -91,160 +106,157 @@ proxies:
     reality-opts:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
-  - name: "TW台湾(mibei77.com 米贝节点分享) (5)"
-    type: vless
-    server: free.fugui.lol
-    port: 19482
-    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    client-fingerprint: ios
-    servername: swdist.apple.com
-    skip-cert-verify: false
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-  - {name: "香港 | HKG #3", server: 47.243.65.243, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, tls: true, servername: lcv8v9l7oyamxxfz.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: lcv8v9l7oyamxxfz.v.3dns.vip}}}
-  - {name: 中国香港 548, server: 47.243.194.125, port: 443, type: vmess, uuid: f23bb427c1f94373876c2f43e9f790f3, alterId: 0, cipher: auto, tls: true, servername: nycqg19zkwacpm1b.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: nycqg19zkwacpm1b.v.3dns.vip}}}
-  - {name: 中国台湾 346, server: 103.115.109.49, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3, skip-cert-verify: true}
-  - {name: 中国台湾 437, server: 160.187.100.109, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: 160.187.100.109, skip-cert-verify: true}
-  - {name: 中国香港 473, server: 202.146.222.89, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: vk.com, skip-cert-verify: true}
-  - {name: 中国香港 479, server: 202.146.222.29, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: 202.146.222.29, skip-cert-verify: true}
-  - {name: HK · VMESS · radikal · 0798685C, server: qtkdr8jxe3wefxjm.v.3dns.vip, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: qTKDR8jXE3wEFxJM.v.3dns.vip}}}
-  - {name: "[www.v2nodes.com] trojan-HK-... #1", server: 2.27.109.179, port: 45464, type: trojan, password: XuMweB2PWs, sni: 2.27.109.179.sslip.io, skip-cert-verify: false}
-  - {name: HK_1|2.0MB/s, server: az-1.linkaa.xyz, port: 53617, type: vmess, uuid: 6E571484-4166-4699-8F58-B34A1823691F, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
-  - {name: HK · VMESS · radikal · 01E57926, server: az-1.linkaa.xyz, port: 53437, type: vmess, uuid: 6e571484-4166-4699-8f58-b34a1823691f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
-  - {name: "CN_147 #1", server: ench-snet-app.w-ctrip.cn, port: 30298, type: trojan, password: b17e9b52db9623bd6c16eea3d7adb5b3, sni: cm.g.doubleclick.net, skip-cert-verify: true}
-  - {name: CN_北京市 百度电信节点, server: jp.sofast.live, port: 52683, type: vless, uuid: 5aaa5259-f924-4682-a4a3-149d472a9dcc, tls: false, network: tcp}
-  - {name: HK · VMESS · shaoyouvip · AC1BFF06, server: az-1.linkaa.xyz, port: 53617, type: vmess, uuid: 6e571484-4166-4699-8f58-b34a1823691f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
-  - {name: trojan|139.180.146.200:8886|549ms|peasoft/NoMo, server: 139.180.146.200, port: 8886, type: trojan, password: e26a229d-e8f2-4ff9-8c7d-58a9d83ee437, sni: 139.180.146.200, skip-cert-verify: true}
-  - {name: HK香港丨yoyapai.com, server: 152.175.6.229, port: 31884, type: vless, uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80, tls: true, servername: hk010.zestapp778.com, client-fingerprint: chrome, network: tcp}
-  - {name: ss|154.46.31.106:443|455ms|peasoft/NoMo, server: 154.46.31.106, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: QFWzCw2uX9B9i6qAYeFBIE}
-  - {name: trojan|66.163.118.131:443|666ms|peasoft/NoMo, server: 66.163.118.131, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.discovergreatjobsandadvanceyourcareer.com, skip-cert-verify: true}
-  - {name: trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo, server: en001.zestapp778.com, port: 29813, type: trojan, password: 5t6i121em5lkmsmk, sni: en001.zestapp778.com, skip-cert-verify: true}
-  - {name: HK_3|4.0MB/s, server: c17b957c5a76ec76.lebufflonfermegroup.us, port: 40011, type: ss, cipher: aes-128-gcm, password: 3411b0af-589e-40f3-b8d5-d2e04ce19fa9}
-  - {name: HK_4|5.4MB/s, server: c17b957c5a76ec76.lebufflonfermegroup.us, port: 40010, type: ss, cipher: aes-128-gcm, password: 3411b0af-589e-40f3-b8d5-d2e04ce19fa9}
-  - {name: _CN_中国->🇭🇰_HK_香港_IPV4, server: 112.49.65.212, port: 18000, type: trojan, password: 3b985d60-e252-4935-8e03-06afeb1144c9, sni: www.biliimg.com, skip-cert-verify: true}
-  - {name: ss|47.85.201.22:443|196ms|peasoft/NoMo, server: 47.85.201.22, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA=}
-  - {name: "香港 | HKG #1", server: 31.59.169.225, port: 443, type: hysteria2, password: ca60984f-b1f0-4073-bd33-4c75168f749a, auth: ca60984f-b1f0-4073-bd33-4c75168f749a, sni: ge-beer-1.fantoff.online, skip-cert-verify: true}
-  - {name: ss|202.50.253.27:19999|376ms|peasoft/NoMo, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.63:19999|1181ms|peasoft/NoMo, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.36:19999|335ms|peasoft/NoMo, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.54:19999|330ms|peasoft/NoMo, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: CN 948, server: 39.108.113.127, port: 10086, type: vmess, uuid: a625d148-e988-4008-b957-e9051a6371d2, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
+  - {name: ss|202.50.253.54:19999|330ms|peasoft/NoMo, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: CN 906, server: 150.242.244.116, port: 2648, type: vmess, uuid: ad298d1d-2ae9-46fa-895c-f0401f38b02c, alterId: 0, cipher: auto, tls: false}
+  - {name: ss|202.50.253.63:19999|1181ms|peasoft/NoMo, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.27:19999|376ms|peasoft/NoMo, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.36:19999|335ms|peasoft/NoMo, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: HK · VMESS · shaoyouvip · DCA84300, server: m.cnmjin.net, port: 16622, type: vmess, uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /, headers: {Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com}}}
+  - {name: "香港 | HKG #1", server: 31.59.169.225, port: 443, type: hysteria2, password: ca60984f-b1f0-4073-bd33-4c75168f749a, auth: ca60984f-b1f0-4073-bd33-4c75168f749a, sni: ge-beer-1.fantoff.online, skip-cert-verify: true}
+  - {name: ss|47.85.201.22:443|196ms|peasoft/NoMo, server: 47.85.201.22, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA=}
+  - {name: _CN_中国->🇭🇰_HK_香港_IPV4, server: 112.49.65.212, port: 18000, type: trojan, password: 3b985d60-e252-4935-8e03-06afeb1144c9, sni: www.biliimg.com, skip-cert-verify: true}
+  - {name: HK_4|5.4MB/s, server: c17b957c5a76ec76.lebufflonfermegroup.us, port: 40010, type: ss, cipher: aes-128-gcm, password: 3411b0af-589e-40f3-b8d5-d2e04ce19fa9}
+  - {name: HK_3|4.0MB/s, server: c17b957c5a76ec76.lebufflonfermegroup.us, port: 40011, type: ss, cipher: aes-128-gcm, password: 3411b0af-589e-40f3-b8d5-d2e04ce19fa9}
+  - {name: trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo, server: en001.zestapp778.com, port: 29813, type: trojan, password: 5t6i121em5lkmsmk, sni: en001.zestapp778.com, skip-cert-verify: true}
+  - {name: trojan|66.163.118.131:443|666ms|peasoft/NoMo, server: 66.163.118.131, port: 443, type: trojan, password: 0ab6c98dae3b48e8b9c4a776b6c9c19a, sni: www.discovergreatjobsandadvanceyourcareer.com, skip-cert-verify: true}
+  - {name: ss|154.46.31.106:443|455ms|peasoft/NoMo, server: 154.46.31.106, port: 443, type: ss, cipher: chacha20-ietf-poly1305, password: QFWzCw2uX9B9i6qAYeFBIE}
+  - {name: HK香港丨yoyapai.com, server: 152.175.6.229, port: 31884, type: vless, uuid: e9a8144e-5237-488a-afb1-9ca3d8d54c80, tls: true, servername: hk010.zestapp778.com, client-fingerprint: chrome, network: tcp}
+  - {name: trojan|139.180.146.200:8886|549ms|peasoft/NoMo, server: 139.180.146.200, port: 8886, type: trojan, password: e26a229d-e8f2-4ff9-8c7d-58a9d83ee437, sni: 139.180.146.200, skip-cert-verify: true}
+  - {name: HK · VMESS · shaoyouvip · AC1BFF06, server: az-1.linkaa.xyz, port: 53617, type: vmess, uuid: 6e571484-4166-4699-8f58-b34a1823691f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
+  - {name: CN_北京市 百度电信节点, server: jp.sofast.live, port: 52683, type: vless, uuid: 5aaa5259-f924-4682-a4a3-149d472a9dcc, tls: false, network: tcp}
+  - {name: "CN_147 #1", server: ench-snet-app.w-ctrip.cn, port: 30298, type: trojan, password: b17e9b52db9623bd6c16eea3d7adb5b3, sni: cm.g.doubleclick.net, skip-cert-verify: true}
+  - {name: HK · VMESS · radikal · 01E57926, server: az-1.linkaa.xyz, port: 53437, type: vmess, uuid: 6e571484-4166-4699-8f58-b34a1823691f, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
+  - {name: HK_1|2.0MB/s, server: az-1.linkaa.xyz, port: 53617, type: vmess, uuid: 6E571484-4166-4699-8F58-B34A1823691F, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /game/resources, headers: {Host: az-1.linkaa.xyz}}}
+  - {name: "[www.v2nodes.com] trojan-HK-... #1", server: 2.27.109.179, port: 45464, type: trojan, password: XuMweB2PWs, sni: 2.27.109.179.sslip.io, skip-cert-verify: false}
+  - {name: HK · VMESS · radikal · 0798685C, server: qtkdr8jxe3wefxjm.v.3dns.vip, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: qTKDR8jXE3wEFxJM.v.3dns.vip}}}
+  - {name: 中国香港 479, server: 202.146.222.29, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: 202.146.222.29, skip-cert-verify: true}
+  - {name: 中国香港 473, server: 202.146.222.89, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: vk.com, skip-cert-verify: true}
+  - {name: 中国台湾 437, server: 160.187.100.109, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: 160.187.100.109, skip-cert-verify: true}
+  - {name: 中国台湾 346, server: 103.115.109.49, port: 443, type: hysteria2, password: H7mP2xY9kJ4nQ8wR5tF6vB3z, auth: H7mP2xY9kJ4nQ8wR5tF6vB3z, sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3, skip-cert-verify: true}
+  - {name: 中国香港 548, server: 47.243.194.125, port: 443, type: vmess, uuid: f23bb427c1f94373876c2f43e9f790f3, alterId: 0, cipher: auto, tls: true, servername: nycqg19zkwacpm1b.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: nycqg19zkwacpm1b.v.3dns.vip}}}
+  - {name: "香港 | HKG #3", server: 47.243.65.243, port: 443, type: vmess, uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3, alterId: 0, cipher: auto, tls: true, servername: lcv8v9l7oyamxxfz.v.3dns.vip, network: ws, ws-opts: {path: /ws-vmess, headers: {Host: lcv8v9l7oyamxxfz.v.3dns.vip}}}
 proxy-groups:
   - name: 🔰 节点选择
     type: select
     proxies:
-      - "🇹🇼 🇨🇳 台湾 | TWN 3"
-      - "TW - zhuhai.uk"
-      - "🇹🇼 🇨🇳 台湾 | TWN"
       - "🇭🇰 香港3|@ripaojiedian"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 台湾2|@ripaojiedian"
       - "🇹🇼_TW_台湾_IPV4"
       - "🇭🇰 香港2|@ripaojiedian"
-      - "🇹🇼 台湾2|@ripaojiedian"
+      - "TW - zhuhai.uk"
+      - "🇹🇼 🇨🇳 台湾 | TWN 3"
+      - "TW台湾(mibei77.com 米贝节点分享) (5)"
       - "TW台湾(mibei77.com 米贝节点分享) (2)"
       - "TW台湾(mibei77.com 米贝节点分享)"
-      - "TW台湾(mibei77.com 米贝节点分享) (5)"
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: 🎥 NETFLIX
     type: select
     proxies:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: ⛔️ 广告拦截
     type: select
     proxies:
@@ -263,148 +275,160 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: 🌏 国内媒体
     type: select
     proxies:
       - 🎯 全球直连
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK香港丨yoyapai.com
-      - _CN_中国->🇭🇰_HK_香港_IPV4
       - "香港 | HKG #1"
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK香港丨yoyapai.com
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
       - 🔰 节点选择
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: 📲 电报信息
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -420,34 +444,37 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - "香港 | HKG #3"
-      - 中国香港 548
-      - 中国台湾 346
-      - 中国台湾 437
-      - 中国香港 473
-      - 中国香港 479
-      - HK · VMESS · radikal · 0798685C
-      - "[www.v2nodes.com] trojan-HK-... #1"
-      - HK_1|2.0MB/s
-      - HK · VMESS · radikal · 01E57926
-      - "CN_147 #1"
-      - CN_北京市 百度电信节点
-      - HK · VMESS · shaoyouvip · AC1BFF06
-      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
-      - HK香港丨yoyapai.com
-      - ss|154.46.31.106:443|455ms|peasoft/NoMo
-      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
-      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
-      - HK_3|4.0MB/s
-      - HK_4|5.4MB/s
-      - _CN_中国->🇭🇰_HK_香港_IPV4
-      - ss|47.85.201.22:443|196ms|peasoft/NoMo
-      - "香港 | HKG #1"
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 948
       - HK - zhuhai.uk
+      - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - CN 906
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · DCA84300
+      - "香港 | HKG #1"
+      - ss|47.85.201.22:443|196ms|peasoft/NoMo
+      - _CN_中国->🇭🇰_HK_香港_IPV4
+      - HK_4|5.4MB/s
+      - HK_3|4.0MB/s
+      - trojan|en001.zestapp778.com:29813|536ms|peasoft/NoMo
+      - trojan|66.163.118.131:443|666ms|peasoft/NoMo
+      - ss|154.46.31.106:443|455ms|peasoft/NoMo
+      - HK香港丨yoyapai.com
+      - trojan|139.180.146.200:8886|549ms|peasoft/NoMo
+      - HK · VMESS · shaoyouvip · AC1BFF06
+      - CN_北京市 百度电信节点
+      - "CN_147 #1"
+      - HK · VMESS · radikal · 01E57926
+      - HK_1|2.0MB/s
+      - "[www.v2nodes.com] trojan-HK-... #1"
+      - HK · VMESS · radikal · 0798685C
+      - 中国香港 479
+      - 中国香港 473
+      - 中国台湾 437
+      - 中国台湾 346
+      - 中国香港 548
+      - "香港 | HKG #3"
 rules:
   - DOMAIN-SUFFIX,local,🎯 全球直连
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
