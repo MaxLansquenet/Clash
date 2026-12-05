@@ -466,11 +466,11 @@ rule-providers:
     interval: 86400
 
 rules:  
-  - SRC-IP-CIDR,192.168.0.34/32,DIRECT
+
   - RULE-SET,reject,🛑 全球拦截
   - RULE-SET,Advertising,🛑 全球拦截
   - RULE-SET,AWAvenue,🛑 全球拦截  
-
+  - SRC-IP-CIDR,192.168.0.34/32,DIRECT
   - RULE-SET,Twitter,🧸 Twitter,no-resolve
   - RULE-SET,Facebook,🧸 Facebook,no-resolve
   - RULE-SET,icloud,🍎 苹果服务,no-resolve
