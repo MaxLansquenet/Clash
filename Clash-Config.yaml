@@ -493,8 +493,6 @@ rules:
   - RULE-SET,Steams, Š Steam,no-resolve
   - RULE-SET,Apkpure, APK_Apkpure,no-resolve
 
-  - DOMAIN-SUFFIX,top81cn.cn,🐟 漏网之鱼
-
   - GEOIP,CN,DIRECT
   - DOMAIN-SUFFIX,cn,DIRECT  
   - RULE-SET,applications,DIRECT
