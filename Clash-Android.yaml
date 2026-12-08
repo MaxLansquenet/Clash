@@ -5452,7 +5452,7 @@ rules:
   - DOMAIN-SUFFIX,58lm.vip,🛑 全球拦截
   - DOMAIN-SUFFIX,592man.com,🛑 全球拦截
   - DOMAIN-SUFFIX,5dg.me,🛑 全球拦截
-108  - DOMAIN-SUFFIX,5dian.org,🛑 全球拦截
+  - DOMAIN-SUFFIX,5dian.org,🛑 全球拦截
   - DOMAIN-SUFFIX,5egk.com,🛑 全球拦截
   - DOMAIN-SUFFIX,5imoney.com,🛑 全球拦截
   - DOMAIN-SUFFIX,5jcom.com.cn,🛑 全球拦截
