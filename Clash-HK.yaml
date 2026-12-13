@@ -106,11 +106,11 @@ proxies:
     reality-opts:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
-  - {name: ss|202.50.253.36:19999|335ms|peasoft/NoMo, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.27:19999|376ms|peasoft/NoMo, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.63:19999|1181ms|peasoft/NoMo, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
+  - {name: ss|202.50.253.63:19999|1181ms|peasoft/NoMo, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.36:19999|335ms|peasoft/NoMo, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: ss|202.50.253.54:19999|330ms|peasoft/NoMo, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.27:19999|376ms|peasoft/NoMo, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN, server: ddrr2.tube-cat.com, port: 25476, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: r.KR3.cat.bilibili.com, skip-cert-verify: true}
   - {name: CN 539, server: 39.108.113.127, port: 10086, type: vmess, uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: CN 575, server: 120.48.133.162, port: 10086, type: vmess, uuid: a063d297-c577-433d-964f-74dec8287326, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
@@ -147,7 +147,6 @@ proxies:
   - {name: 120.232.204.58:31343, server: 120.232.204.58, port: 31343, type: http, tls: true}
   - {name: twmoon1-cdn-route.couldflare-cdn.com:1443, server: twmoon1-cdn-route.couldflare-cdn.com, port: 1443, type: http, username: mrwdfNTD8M79LCukCieldrqZWqs=, password: exaxgqkKkd0TAMrCxeonWg==, tls: true}
   - {name: by-us-fmt-5-edge-1.bringyour.com:7143, server: by-us-fmt-5-edge-1.bringyour.com, port: 7143, type: http, username: 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24, password: x, tls: true}
-  - {name: ss|8.216.17.189:5555|204ms|peasoft/NoMo, server: 8.216.17.189, port: 5555, type: ss, cipher: aes-256-gcm, password: 123456}
 proxy-groups:
   - name: 🔰 节点选择
     type: select
@@ -164,11 +163,11 @@ proxy-groups:
       - "TW台湾(mibei77.com 米贝节点分享) (2)"
       - ♻️ 自动选择
       - 🎯 全球直连
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -205,17 +204,16 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -252,18 +250,17 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: 🎥 NETFLIX
     type: select
     proxies:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -300,7 +297,6 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: ⛔️ 广告拦截
     type: select
     proxies:
@@ -319,11 +315,11 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -360,7 +356,6 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -382,11 +377,11 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -423,17 +418,16 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: 📲 电报信息
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -470,18 +464,17 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -518,7 +511,6 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -534,11 +526,11 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
-      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
-      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
       - HK - zhuhai.uk
+      - ss|202.50.253.63:19999|1181ms|peasoft/NoMo
+      - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
+      - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
       - CN 539
       - CN 575
@@ -575,7 +567,6 @@ proxy-groups:
       - 120.232.204.58:31343
       - twmoon1-cdn-route.couldflare-cdn.com:1443
       - by-us-fmt-5-edge-1.bringyour.com:7143
-      - ss|8.216.17.189:5555|204ms|peasoft/NoMo
 rules:
   - DOMAIN-SUFFIX,local,🎯 全球直连
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
