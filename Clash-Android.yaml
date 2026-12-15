@@ -69,6 +69,78 @@ proxies:
     sni: iosapps.itunes.apple.com
     skip-cert-verify: true
     udp: true
+  - name: "🇷🇺 俄罗斯 568"
+    type: vless
+    server: 80.66.79.158
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    network: tcp
+    tls: true
+    udp: true
+    client-fingerprint: firefox
+    servername: 90ac46t.msk1.safetunn.shop
+    skip-cert-verify: false
+    reality-opts:
+      public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+      short-id: ec25ece1e3a2ca63
+  - name: "🇺🇸 美国 | USA 13|196KB/s"
+    type: vless
+    server: 196.196.148.234
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    servername: 8cc3e3t.us12.safetunn.shop
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+      short-id: 0fce982486ad9e62
+  - name: "🇫🇷 法国 | FRA"
+    type: vless
+    server: 199.19.77.70
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    servername: da1c91t.es2.hopnode.icu
+    skip-cert-verify: false
+    reality-opts:
+      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+      short-id: 495b02e4ce9bacd3
+  - name: "🇸🇪 瑞典 | SWE 2"
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    network: tcp
+    tls: true
+    udp: true
+    client-fingerprint: firefox
+    servername: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - name: "🇨🇿 捷克 567"
+    type: vless
+    server: 95.182.80.144
+    port: 8443
+    uuid: "2db97b2a-8ce7-484c-99b2-51d96e563937"
+    network: tcp
+    tls: true
+    udp: true
+    client-fingerprint: chrome
+    servername: www.speedtest.net
+    skip-cert-verify: false
+    reality-opts:
+      public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+      short-id: 52c46bf7fdd3b5be
   - name: "🇳🇱 荷兰 505"
     type: vless
     server: 4cbbbbt.nl28.hopnode.icu
@@ -111,21 +183,6 @@ proxies:
     reality-opts:
       public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
       short-id: 3c32e1d148f1b29c
-  - name: "🇺🇸 美国 | USA 13|196KB/s"
-    type: vless
-    server: 196.196.148.234
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    servername: 8cc3e3t.us12.safetunn.shop
-    skip-cert-verify: false
-    reality-opts:
-      public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-      short-id: 0fce982486ad9e62
   - name: "🇳🇱 荷兰 545"
     type: vless
     server: 79.182.72.1
@@ -169,49 +226,6 @@ proxies:
     reality-opts:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
-  - name: "🇷🇺 俄罗斯 568"
-    type: vless
-    server: 80.66.79.158
-    port: 443
-    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
-    network: tcp
-    tls: true
-    udp: true
-    client-fingerprint: firefox
-    servername: 90ac46t.msk1.safetunn.shop
-    skip-cert-verify: false
-    reality-opts:
-      public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-      short-id: ec25ece1e3a2ca63
-  - name: "🇸🇪 瑞典 | SWE 2"
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    network: tcp
-    tls: true
-    udp: true
-    client-fingerprint: firefox
-    servername: 6d0d3ct.se5.h1clayd.shop
-    skip-cert-verify: false
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: "🇫🇷 法国 | FRA"
-    type: vless
-    server: 199.19.77.70
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    servername: da1c91t.es2.hopnode.icu
-    skip-cert-verify: false
-    reality-opts:
-      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-      short-id: 495b02e4ce9bacd3
   - name: "ES - zhuhai.uk"
     type: vless
     server: 196.242.3.9
@@ -624,9 +638,23 @@ proxies:
     reality-opts:
       public-key: GvvkY8xYb9QjvwvzYq_uNC4tOGd0DCxRnz6770-xgkI
       short-id: 6ba85179e30d4fc2
-  - name: "🇳🇱 荷兰 608"
+  - name: "\U0001F1E6\U0001F1F1AL_1|811KB/s"
     type: vless
-    server: 55661dt.nl9.hopnode.icu
+    server: f776ae32.al4.hopnode.icu
+    port: 443
+    uuid: "e777327e-b885-4aba-9a4f-e0d0fc0986fb"
+    network: tcp
+    tls: true
+    udp: true
+    client-fingerprint: chrome
+    servername: f776ae32.al4.hopnode.icu
+    skip-cert-verify: false
+    reality-opts:
+      public-key: Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik
+      short-id: dc05dd1014774457
+  - name: "\U0001F1F3\U0001F1F1NL_13|882KB/s"
+    type: vless
+    server: 164.5.225.144
     port: 443
     uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
     network: tcp
@@ -638,29 +666,31 @@ proxies:
     reality-opts:
       public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
       short-id: e1fe01eaac657173
-  - {name: US · TROJAN · clashmeta · C5B32176, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false}
-  - {name: SOCKS5-2, server: 91.107.179.68, port: 10809, type: socks5}
-  - {name: "[www.v2nodes.com] ss-IT-1619...", server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: 美国 | USA 9|1KB/s, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
+  - {name: "__GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]", server: 157.90.113.23, port: 9052, type: socks5, username: 157.90.113.23, password: 905}
+  - {name: SOCKS5-3, server: 57.128.249.250, port: 9052, type: socks5}
+  - {name: JP_1|1.6MB/s, server: 43.133.21.24, port: 3001, type: socks5}
+  - {name: Node-029, server: 101.36.104.46, port: 10808, type: socks5}
+  - {name: "__KR_38|130KB_s|R002-260618 [569dc8994b2c]", server: 183.106.215.208, port: 1080, type: socks5}
+  - {name: "意大利 | ITA #3", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.45:19999|2698ms|ermaozi/get_, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: NZ · SS · ts-sf-clash · 85D8FD98, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: SOCKS5-2, server: 91.107.179.68, port: 10809, type: socks5}
+  - {name: Node-025, server: 101.36.104.239, port: 10808, type: socks5}
+  - {name: "❓Other_17|213KB/s|R002-260618 [01246ba37aaa]", server: 121.169.46.116, port: 1090, type: socks5, username: 121.169.46.116, password: "1090\x00x00DJjbE0wUWxNMFE2Og"}
+  - {name: KR_0b85e_0009, server: 121.169.46.116, port: 1090, type: socks5}
+  - {name: Node-051, server: 45.61.188.134, port: 44499, type: socks5}
+  - {name: "D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac", server: 121.169.46.116, port: 1090, type: socks5}
+  - {name: "KR_35|300KB/s|R002-260618 [3805dcb92455]", server: 121.169.46.116, port: 1090, type: socks5, username: 121.169.46.116, password: 10}
+  - {name: Node-049, server: 107.174.30.92, port: 1080, type: socks5}
+  - {name: ss|202.50.253.90:19999|409ms|ermaozi/get_, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: ss|202.50.253.99:19999|534ms|ermaozi/get_, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: "[www.v2nodes.com] ss-IT-1619...", server: 202.50.253.72, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
+  - {name: US · TROJAN · clashmeta · C5B32176, server: sclass-c2.catcat321.com, port: 20003, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: hk.catxstar.com, skip-cert-verify: false}
+  - {name: 美国 | USA 9|1KB/s, server: 172.245.106.236, port: 23567, type: vmess, uuid: 94b804fa-f7f0-4105-9544-ec667c876bee, alterId: 0, cipher: auto, tls: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
   - {name: SOCKS5-8, server: 107.174.30.94, port: 1080, type: socks5}
   - {name: "美国 | USA #2|893KB/s", server: 172.245.106.236, port: 52080, type: vmess, uuid: 069b590d-895b-4707-bf71-7c204c3f6e77, alterId: 0, cipher: auto, tls: false, network: http, http-opts: {method: GET, path: [/x], headers: {Host: [down-cdn.dingtalk.com]}}}
   - {name: US · SSR · clashmeta · B0809A65, server: ssr2.762988.xyz, port: 33336, type: ssr, cipher: chacha20-ietf, password: dongtaiwang.com, protocol: auth_chain_a, obfs: tls1.2_ticket_auth, protocol-param: "", obfs-param: ""}
-  - {name: ss|202.50.253.90:19999|409ms|ermaozi/get_, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: ss|202.50.253.45:19999|2698ms|ermaozi/get_, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: "意大利 | ITA #3", server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
-  - {name: "__KR_38|130KB_s|R002-260618 [569dc8994b2c]", server: 183.106.215.208, port: 1080, type: socks5}
-  - {name: Node-029, server: 101.36.104.46, port: 10808, type: socks5}
-  - {name: ss|202.50.253.99:19999|534ms|ermaozi/get_, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: SOCKS5-93.100.74.173:8088, server: 93.100.74.173, port: 8088, type: socks5}
-  - {name: Node-051, server: 45.61.188.134, port: 44499, type: socks5}
-  - {name: Node-025, server: 101.36.104.239, port: 10808, type: socks5}
-  - {name: JP_1|1.6MB/s, server: 43.133.21.24, port: 3001, type: socks5}
-  - {name: "D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac", server: 121.169.46.116, port: 1090, type: socks5}
-  - {name: Node-049, server: 107.174.30.92, port: 1080, type: socks5}
-  - {name: "KR_35|300KB/s|R002-260618 [3805dcb92455]", server: 121.169.46.116, port: 1090, type: socks5, username: 121.169.46.116, password: 10}
-  - {name: KR_0b85e_0009, server: 121.169.46.116, port: 1090, type: socks5}
-  - {name: "❓Other_17|213KB/s|R002-260618 [01246ba37aaa]", server: 121.169.46.116, port: 1090, type: socks5, username: 121.169.46.116, password: "1090\x00x00DJjbE0wUWxNMFE2Og"}
   - {name: SOCKS5-5.255.99.75:1080, server: 5.255.99.75, port: 1080, type: socks5}
   - {name: socks5-104.222.245.104:20000, server: 104.222.245.104, port: 20000, type: socks5}
   - {name: 美国 280, server: 204.12.225.226, port: 443, type: vmess, uuid: ee716238-0808-4db5-a6be-145dab475114, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /linkvws, headers: {Host: avgobeat.org}}}
@@ -670,10 +700,8 @@ proxies:
   - {name: Node-39-43.250.173, server: 43.250.173.32, port: 1080, type: socks5}
   - {name: ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu, server: leviko-it5734.shopingggg.ir, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: "US_12|430KB/s|M003-260806 [200118b25471]", server: cf.0sm.com, port: 443, type: vmess, uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: vmess.lbw666.dpdns.org}}}
-  - {name: SOCKS5-3, server: 57.128.249.250, port: 9052, type: socks5}
   - {name: SOCKS5-5.255.113.177-1080-2, server: 5.255.113.177, port: 1080, type: socks5}
   - {name: SOCKS5-157.90.113.23:9052, server: 157.90.113.23, port: 9052, type: socks5}
-  - {name: "__GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]", server: 157.90.113.23, port: 9052, type: socks5, username: 157.90.113.23, password: 905}
   - {name: SOCKS5-5.255.117.250:1080, server: 5.255.117.250, port: 1080, type: socks5}
   - {name: SOCKS5-220.158.232.118:1080, server: 220.158.232.118, port: 1080, type: socks5}
   - {name: 德国 215, server: 47.254.148.169, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=}
@@ -1085,24 +1113,22 @@ proxies:
   - {name: DE_2|4.5MB/s, server: 211.91.158.26, port: 21118, type: ss, cipher: chacha20-ietf-poly1305, password: 9325a345-c72f-4637-a8f4-34f9effb7ba6}
   - {name: GB_3|4.3MB/s, server: 211.91.158.44, port: 21104, type: ss, cipher: chacha20-ietf-poly1305, password: 9325a345-c72f-4637-a8f4-34f9effb7ba6}
   - {name: IT_2|4.2MB/s, server: 211.91.158.26, port: 21120, type: ss, cipher: chacha20-ietf-poly1305, password: 9325a345-c72f-4637-a8f4-34f9effb7ba6}
-  - {name: GB_4|4.4MB/s, server: 211.91.158.44, port: 21117, type: ss, cipher: chacha20-ietf-poly1305, password: 9325a345-c72f-4637-a8f4-34f9effb7ba6}
-  - {name: 美国 418, server: 199.181.197.1, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
+  - {name: "US_663|290KB/s|M003-260806 [23db33035ffa]", server: 104.21.0.1, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}}
+  - {name: SOCKS5-111.119.162.248_10990, server: 111.119.162.248, port: 10990, type: socks5}
+  - {name: US · VMESS · radikal · 058149FF, server: 104.18.32.47, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}}
   - {name: socks5-209.97.150.167:1080, server: 209.97.150.167, port: 1080, type: socks5}
-  - {name: 美国 238, server: 104.16.6.70, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: 美国 265, server: 172.66.0.1, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: 美国 536, server: 104.25.0.1, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
   - {name: 机场推荐:dafei.de 美国 89_IPV4, server: 188.114.99.137, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
+  - {name: 机场推荐:dafei.de 美国 18_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
+  - {name: socks5-128.199.202.122:1080_39, server: 128.199.202.122, port: 1080, type: socks5}
+  - {name: SOCKS5-103.240.68.154:1080, server: 103.240.68.154, port: 1080, type: socks5}
+  - {name: socks5-139.100.1.94:1080_29, server: 139.100.1.94, port: 1080, type: socks5}
   - {name: vmess|guanwang.awsno.com:443|294ms|anaer/Sub, server: guanwang.awsno.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
   - {name: Node-36-192.82.55., server: 192.82.55.118, port: 1080, type: socks5}
-  - {name: 美国 459, server: 104.27.0.1, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: "@DeltaKroneckerGithub_3021_IPV4", server: 172.64.145.93, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: 机场推荐:dafei.de 美国 18_IPV4, server: 172.67.190.164, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: CA · VMESS · radikal · 06E1923D, server: 104.18.42.163, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
-  - {name: socks5-128.199.202.122:1080_39, server: 128.199.202.122, port: 1080, type: socks5}
-  - {name: vmess|www.shopify.com:443|114ms|anaer/Sub, server: www.shopify.com, port: 443, type: vmess, uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /hls/cctv5phd.m3u8, headers: {Host: guanwang.awsno.com}}}
   - {name: Node-37-178.253.99, server: 178.253.99.68, port: 1080, type: socks5}
-  - {name: US · VMESS · ts-sf-v2ray · C514303E, server: 104.16.0.1, port: 8443, type: vmess, uuid: 60441548-b68e-43b2-8191-e3b884be4b3c, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /lMnsZUN4/, headers: {Host: v2ray1.dozapp.xyz}}}
-  - {name: socks5-139.100.1.94:1080_29, server: 139.100.1.94, port: 1080, type: socks5}
+  - {name: SOCKS5-203.189.152.79_1080, server: 203.189.152.79, port: 1080, type: socks5}
+  - {name: socks5-111.119.162.248:10910, server: 111.119.162.248, port: 10910, type: socks5}
+  - {name: 美国 607, server: 104.26.0.1, port: 443, type: vmess, uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db, alterId: 0, cipher: auto, tls: true, network: ws, ws-opts: {path: /ws, headers: {Host: vmess.lbw666.dpdns.org}}}
+  - {name: socks5-111.119.162.248:10928, server: 111.119.162.248, port: 10928, type: socks5}
 proxy-groups:
   - name: 🔰 节点选择
     type: select
@@ -1115,16 +1141,17 @@ proxy-groups:
       - "🇳🇴 挪威 | NOR"
       - "🇵🇱 波兰 | POL"
       - "🇺🇸 美国 | USA 5"
+      - "🇷🇺 俄罗斯 568"
+      - "🇺🇸 美国 | USA 13|196KB/s"
+      - "🇫🇷 法国 | FRA"
+      - "🇸🇪 瑞典 | SWE 2"
+      - "🇨🇿 捷克 567"
       - "🇳🇱 荷兰 505"
       - "vless|196.196.148.85:443|2763ms|ermaozi/get_"
       - "🇳🇱 荷兰 593"
-      - "🇺🇸 美国 | USA 13|196KB/s"
       - "🇳🇱 荷兰 545"
       - "SG - zhuhai.uk 03"
       - "\U0001F1F1\U0001F1F9LT_1|1.3MB/s"
-      - "🇷🇺 俄罗斯 568"
-      - "🇸🇪 瑞典 | SWE 2"
-      - "🇫🇷 法国 | FRA"
       - "ES - zhuhai.uk"
       - "\U0001F1F3\U0001F1F1NL_8|866KB/s"
       - "\U0001F1EE\U0001F1F9IT_1|676KB/s"
@@ -1153,32 +1180,35 @@ proxy-groups:
       - "🇺🇸US美国丨yoyapai.com_18"
       - "🇱🇻LV拉脱维亚丨yoyapai.com"
       - "❓未知丨yoyapai.com_61"
-      - "🇳🇱 荷兰 608"
+      - "\U0001F1E6\U0001F1F1AL_1|811KB/s"
+      - "\U0001F1F3\U0001F1F1NL_13|882KB/s"
       - ♻️ 自动选择
       - 🎯 全球直连
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -1188,10 +1218,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -1603,52 +1631,52 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -1658,10 +1686,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -2073,53 +2099,53 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: 🎥 NETFLIX
     type: select
     proxies:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -2129,10 +2155,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -2544,24 +2568,22 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: ⛔️ 广告拦截
     type: select
     proxies:
@@ -2580,29 +2602,31 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -2612,10 +2636,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -3027,24 +3049,22 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -3055,29 +3075,31 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -3087,10 +3109,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -3502,52 +3522,52 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: 📲 电报信息
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -3557,10 +3577,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -3972,53 +3990,53 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -4028,10 +4046,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -4443,24 +4459,22 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -4476,29 +4490,31 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - US · TROJAN · clashmeta · C5B32176
-      - SOCKS5-2
-      - "[www.v2nodes.com] ss-IT-1619..."
-      - 美国 | USA 9|1KB/s
+      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
+      - SOCKS5-3
+      - JP_1|1.6MB/s
+      - Node-029
+      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
+      - "意大利 | ITA #3"
+      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
       - NZ · SS · ts-sf-clash · 85D8FD98
+      - SOCKS5-2
+      - Node-025
+      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
+      - KR_0b85e_0009
+      - Node-051
+      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
+      - KR_35|300KB/s|R002-260618 [3805dcb92455]
+      - Node-049
+      - ss|202.50.253.90:19999|409ms|ermaozi/get_
+      - ss|202.50.253.99:19999|534ms|ermaozi/get_
+      - "[www.v2nodes.com] ss-IT-1619..."
+      - US · TROJAN · clashmeta · C5B32176
+      - 美国 | USA 9|1KB/s
       - SOCKS5-8
       - "美国 | USA #2|893KB/s"
       - US · SSR · clashmeta · B0809A65
-      - ss|202.50.253.90:19999|409ms|ermaozi/get_
-      - ss|202.50.253.45:19999|2698ms|ermaozi/get_
-      - "意大利 | ITA #3"
-      - __KR_38|130KB_s|R002-260618 [569dc8994b2c]
-      - Node-029
-      - ss|202.50.253.99:19999|534ms|ermaozi/get_
       - SOCKS5-93.100.74.173:8088
-      - Node-051
-      - Node-025
-      - JP_1|1.6MB/s
-      - D🔴🇰🇷hos[🎬🤖📺🎭]_dokng.com_ee2b07ac
-      - Node-049
-      - KR_35|300KB/s|R002-260618 [3805dcb92455]
-      - KR_0b85e_0009
-      - ❓Other_17|213KB/s|R002-260618 [01246ba37aaa]
       - SOCKS5-5.255.99.75:1080
       - socks5-104.222.245.104:20000
       - 美国 280
@@ -4508,10 +4524,8 @@ proxy-groups:
       - Node-39-43.250.173
       - ss|leviko-it5734.shopin:19999|289ms|freeIP/outpu
       - US_12|430KB/s|M003-260806 [200118b25471]
-      - SOCKS5-3
       - SOCKS5-5.255.113.177-1080-2
       - SOCKS5-157.90.113.23:9052
-      - __GB_18|3_0MB_s|K001-260618 [8ac2b0d2624d]
       - SOCKS5-5.255.117.250:1080
       - SOCKS5-220.158.232.118:1080
       - 德国 215
@@ -4923,24 +4937,22 @@ proxy-groups:
       - DE_2|4.5MB/s
       - GB_3|4.3MB/s
       - IT_2|4.2MB/s
-      - GB_4|4.4MB/s
-      - 美国 418
+      - US_663|290KB/s|M003-260806 [23db33035ffa]
+      - SOCKS5-111.119.162.248_10990
+      - US · VMESS · radikal · 058149FF
       - socks5-209.97.150.167:1080
-      - 美国 238
-      - 美国 265
-      - 美国 536
       - 机场推荐:dafei.de 美国 89_IPV4
+      - 机场推荐:dafei.de 美国 18_IPV4
+      - socks5-128.199.202.122:1080_39
+      - SOCKS5-103.240.68.154:1080
+      - socks5-139.100.1.94:1080_29
       - vmess|guanwang.awsno.com:443|294ms|anaer/Sub
       - Node-36-192.82.55.
-      - 美国 459
-      - "@DeltaKroneckerGithub_3021_IPV4"
-      - 机场推荐:dafei.de 美国 18_IPV4
-      - CA · VMESS · radikal · 06E1923D
-      - socks5-128.199.202.122:1080_39
-      - vmess|www.shopify.com:443|114ms|anaer/Sub
       - Node-37-178.253.99
-      - US · VMESS · ts-sf-v2ray · C514303E
-      - socks5-139.100.1.94:1080_29
+      - SOCKS5-203.189.152.79_1080
+      - socks5-111.119.162.248:10910
+      - 美国 607
+      - socks5-111.119.162.248:10928
 rules:
   - DOMAIN-SUFFIX,local,🎯 全球直连
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
