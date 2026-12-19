@@ -120,8 +120,8 @@ proxies:
     reality-opts:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
-  - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
   - {name: CN 654, server: 120.48.133.162, port: 10086, type: vmess, uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
+  - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
   - {name: ss|202.50.253.27:19999|376ms|peasoft/NoMo, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: ss|202.50.253.36:19999|335ms|peasoft/NoMo, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
   - {name: ss|202.50.253.54:19999|330ms|peasoft/NoMo, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=}
@@ -183,8 +183,8 @@ proxy-groups:
       - "TW台湾(mibei77.com 米贝节点分享) (2)"
       - ♻️ 自动选择
       - 🎯 全球直连
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -234,8 +234,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -286,8 +286,8 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -350,8 +350,8 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -417,8 +417,8 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -468,8 +468,8 @@ proxy-groups:
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -520,8 +520,8 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -581,8 +581,8 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - HK - zhuhai.uk
       - CN 654
+      - HK - zhuhai.uk
       - ss|202.50.253.27:19999|376ms|peasoft/NoMo
       - ss|202.50.253.36:19999|335ms|peasoft/NoMo
       - ss|202.50.253.54:19999|330ms|peasoft/NoMo
@@ -10852,4 +10852,3 @@ rules:
   - DOMAIN-KEYWORD,XLLiveUD,🎯 全球直连
   - GEOIP,CN,🎯 全球直连
   - MATCH,🐟 漏网之鱼
-
