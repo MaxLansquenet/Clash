@@ -128,9 +128,9 @@ proxies:
     reality-opts:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
+  - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
   - {name: CN 654, server: 120.48.133.162, port: 10086, type: vmess, uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: CN 4406, server: 120.48.133.162, port: 10086, type: vmess, uuid: c2739007-0b45-4799-8c8f-63265965d926, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
-  - {name: HK - zhuhai.uk, server: 61.142.113.42, port: 6666, type: socks5}
   - {name: CN 987, server: 39.108.113.127, port: 10086, type: vmess, uuid: c2739007-0b45-4799-8c8f-63265965d926, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /}}
   - {name: CN 01, server: guangzhou.ednovas.life, port: 22222, type: vmess, uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669, alterId: 0, cipher: auto, tls: false}
   - {name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN, server: ddrr2.tube-cat.com, port: 25476, type: trojan, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, sni: r.KR3.cat.bilibili.com, skip-cert-verify: true}
@@ -190,9 +190,9 @@ proxy-groups:
       - "TW台湾(mibei77.com 米贝节点分享) (2)"
       - ♻️ 自动选择
       - 🎯 全球直连
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -239,9 +239,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -289,9 +289,9 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -351,9 +351,9 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -416,9 +416,9 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -465,9 +465,9 @@ proxy-groups:
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -515,9 +515,9 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
@@ -574,9 +574,9 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
+      - HK - zhuhai.uk
       - CN 654
       - CN 4406
-      - HK - zhuhai.uk
       - CN 987
       - CN 01
       - ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
